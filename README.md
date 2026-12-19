@@ -10,4 +10,4 @@ SEO and AEO strategist with 12+ years in search, now building AI tools that help
 Agents and RAG systems
 
 ## Find me
-[Portfolio](https://sidharthvijayan.github.io/portfolio/) | [LinkedIn][([add your link here)](https://www.linkedin.com/in/siddharth-v-nair-creat1ve/)]
+[Portfolio](https://sidharthvijayan.github.io/portfolio/) | [[LinkedIn](https://www.linkedin.com/in/siddharth-v-nair-creat1ve/)]
