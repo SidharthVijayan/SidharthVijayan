@@ -1,4 +1,4 @@
-# Hi, I'm Sidharth
+# Hi, I'm Sidharth Vijayan aka Ccidd 
 
 SEO and AEO strategist with 12+ years in search, now building AI tools that help web pages get found and cited by ChatGPT, Perplexity and similar tools.
 
